@@ -1,5 +1,6 @@
 # NoteBookLM_MiniGuia
 notebookLM para entender a trajetória e a influência de Mary Shelley na literatura.
+<https://notebooklm.google.com/notebook/6d857eeb-b52c-4289-bb93-d13c5a8fdac1>
 
 /// Fontes Consultadas ///
 
